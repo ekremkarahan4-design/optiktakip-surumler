@@ -1,5 +1,10 @@
 {
- "tarih": "2026-12-09T13:04:09",
- "liste": {},
- "imza": "519ecc0dc8bf40e395eaed137e6cc8586e03823aa7c60ffec5f256dbc39d16d0da173f6d8a1f1ea943fff48647bab21ca967779aaff69f843892d66102d35b07"
+ "tarih": "2026-12-11T18:43:17",
+ "liste": {
+  "no:A0A84874": {
+   "durum": "sil",
+   "not": "DENEME"
+  }
+ },
+ "imza": "713d413a574e22f3f52c1c981c4b968dcd9255e77983a646635e16084d369c813206e1b68a0cb853191939aa907c49a35c1c1d1a314a19d086c2ac9e0979fc08"
 }
