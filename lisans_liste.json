@@ -1,5 +1,5 @@
 {
- "tarih": "2026-12-21T11:08:41",
+ "tarih": "2026-12-21T17:11:00",
  "liste": {
   "no:A0A84874": {
    "durum": "sil",
@@ -10,9 +10,10 @@
    "not": "OEN OPTİK",
    "oz": {
     "takip": true,
-    "foy": true
+    "foy": true,
+    "akis": true
    }
   }
  },
- "imza": "e1e1b53305a42fbbce482300443507a94d64d6552e9bde6ef8dffd67cb369ba8c86db8f439837e458fb05038777f0700dcee2d44e082e389a89bd57d9224ee01"
+ "imza": "daf78e50a3ecf16ade5da65d8f6ec22de3f3a1a9cd08f4e089ff9a517f8fba8025ee3e849e27ef74a209588a6c737b49b82f70f8c072df96c73b649e34e50b0f"
 }
