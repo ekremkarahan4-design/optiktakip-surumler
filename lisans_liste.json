@@ -1,5 +1,5 @@
 {
- "tarih": "2026-12-23T18:29:12",
+ "tarih": "2026-12-26T16:15:32",
  "liste": {
   "no:A0A84874": {
    "durum": "sil",
@@ -17,7 +17,20 @@
     "siparis": true,
     "telefon": true
    }
+  },
+  "no:A409AFAD": {
+   "durum": "",
+   "not": "İPEKGÖZ OPTİK",
+   "oz": {
+    "takip": false,
+    "foy": false,
+    "akis": true,
+    "sesli": false,
+    "olcum": true,
+    "siparis": true,
+    "telefon": false
+   }
   }
  },
- "imza": "57f8a977b02f21c8b0a1b271d1eb2a8c3100e1a9c52ab3d04014bf731df014c67bd1afc25bd1160b7da9a82d6ac2323f53685ad7419504542321bea51cd6e300"
+ "imza": "141a953ab24a33546bb51998775151f75fa68b539d2cd90e985fb000201f522a233e15cf5f0e8f0a4511131ef929ceca3c381c99172130812d30f2a8be63570c"
 }
