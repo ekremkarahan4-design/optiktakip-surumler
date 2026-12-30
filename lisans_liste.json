@@ -1,5 +1,5 @@
 {
- "tarih": "2026-12-26T16:15:32",
+ "tarih": "2026-12-30T16:38:20",
  "liste": {
   "no:A0A84874": {
    "durum": "sil",
@@ -15,7 +15,9 @@
     "sesli": false,
     "olcum": true,
     "siparis": true,
-    "telefon": true
+    "telefon": true,
+    "satis": false,
+    "kapali": true
    }
   },
   "no:A409AFAD": {
@@ -32,5 +34,5 @@
    }
   }
  },
- "imza": "141a953ab24a33546bb51998775151f75fa68b539d2cd90e985fb000201f522a233e15cf5f0e8f0a4511131ef929ceca3c381c99172130812d30f2a8be63570c"
+ "imza": "68f9ce1cab6d4e5a93daf79a822faa4c697ad547ec5d6389124313c33d66ae01bfd958aa1d2336aab752d316ab217bb56413e13da56020bcb2daf62b7739ef0b"
 }
